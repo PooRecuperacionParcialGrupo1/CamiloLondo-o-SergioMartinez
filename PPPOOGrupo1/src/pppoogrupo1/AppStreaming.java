@@ -6,9 +6,9 @@ package pppoogrupo1;
 
 /**
  *
- * @author camilo londoño
+ * @author sergio martinez y camilo londoño
  */
-public class PPPOOGrupo1 {
+public class AppStreaming {
 
     
     public static void main(String[] args) {

@@ -8,7 +8,7 @@ import java.util.Objects;
 
 /**
  *
- * @author sergi
+ * @author sergio martinez y camilo londoño
  */
 public abstract class ContenidoMultimedia {
     String titulo;                        //-----------> atributos
